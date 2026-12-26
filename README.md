@@ -2,9 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:20190d,100:bb913f&height=220&section=header&text=Muhammad%20Abdullah&fontSize=42&fontColor=f3d58c&animation=fadeIn&fontAlignY=38&desc=BUILD%20%E2%80%A2%20SHIP%20%E2%80%A2%20SCALE&descAlignY=59&descSize=17" alt="Muhammad Abdullah — Build, Ship, Scale" width="100%" />
 
-### Turning ideas into practical digital products
+### Building practical products, from idea to implementation
 
-Software development · Product thinking · Project coordination
+**Software Development** &nbsp; · &nbsp; **Product Thinking** &nbsp; · &nbsp; **Project Coordination**
+
+[![GitHub](https://img.shields.io/badge/Explore%20my%20work-GitHub-171717?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/abdullahhjg?tab=repositories)
 
 </div>
 
@@ -12,29 +14,52 @@ Software development · Product thinking · Project coordination
 
 ## About me
 
-I'm Muhammad Abdullah, a software developer focused on building useful applications and learning through real projects. I enjoy taking an idea from problem definition to implementation, bringing together thoughtful design, development, and project planning.
+I'm **Muhammad Abdullah**, a software developer interested in turning real problems into useful digital products. My work spans web applications, desktop software, automation, and project coordination. I value clear requirements, thoughtful user experiences, and steady improvement through hands-on development.
 
-- Building **One Health EBS**, an event-based surveillance project connecting human, animal, and environmental health.
-- Exploring **PLOTVerse**, a map-first real estate discovery concept.
-- Coordinating development teams and project tasks through **Jira** and **Wrike**.
+- **Building:** One Health EBS, an event-based surveillance project for cross-sector coordination.
+- **Exploring:** PLOTVerse, a map-first real estate discovery concept.
+- **Coordinating:** Development work using Jira and Wrike, including task planning and progress tracking.
+- **Interested in:** Full-stack development, geospatial applications, software testing, and product development.
 
-## Selected projects
+## Featured work
 
-| Project | What it explores | Technologies |
-|:--|:--|:--|
-| [Real Estate Management System](https://github.com/abdullahhjg/real-estate-management-system) | Property listings, sales and rentals, inquiries, and administration. | PHP · MySQL · JavaScript · Bootstrap |
-| [Alexa Lite](https://github.com/abdullahhjg/ALexa-lite) | A voice assistant for everyday commands and interactions. | Python · Speech Recognition |
-| [Java Banking System GUI](https://github.com/abdullahhjg/banking-system-java-gui) | A desktop application exploring banking operations and object-oriented design. | Java · Swing |
+### 🏥 One Health EBS
+A final year project focused on event-based surveillance and coordination across human, animal, and environmental health. The project explores event reporting, investigation workflows, and collaboration between sectors. **In development.**
 
-## Currently building
+### 🗺️ PLOTVerse
+A map-first real estate discovery concept designed to help users explore property listings. The MVP explores interactive maps, property information, and a straightforward discovery experience. **In development.**
 
-**One Health EBS** — A final year project exploring event-based surveillance and cross-sector coordination. Development is ongoing.
+### 🏘️ [Real Estate Management System](https://github.com/abdullahhjg/real-estate-management-system)
+A web application for property listings, rental and sales management, contact inquiries, and administration.
 
-**PLOTVerse** — A map-first real estate discovery concept, currently in development.
+`PHP` `MySQL` `JavaScript` `Bootstrap`
 
-## Tools & technologies
+### 🎙️ [Alexa Lite](https://github.com/abdullahhjg/ALexa-lite)
+A Python voice assistant that explores speech recognition, spoken responses, and everyday voice commands.
 
-`Python`  `Java`  `JavaScript`  `PHP`  `MySQL`  `PostgreSQL`  `Git`  `GitHub`  `Jira`  `Wrike`
+`Python` `Speech Recognition` `Text-to-Speech`
+
+### 🏦 [Java Banking System GUI](https://github.com/abdullahhjg/banking-system-java-gui)
+A desktop application demonstrating customer management, transactions, loan workflows, and object-oriented programming.
+
+`Java` `Swing` `OOP`
+
+## Skills & tools
+
+| Area | Experience and tools |
+|:--|:--|
+| **Programming** | Python, Java, JavaScript, TypeScript, PHP |
+| **Web development** | Next.js, Tailwind CSS, Bootstrap |
+| **Data & mapping** | PostgreSQL, MySQL, Prisma, MapLibre GL JS |
+| **Testing** | Selenium, pytest, manual testing, test planning |
+| **Collaboration** | Git, GitHub, Jira, Wrike |
+| **Project practices** | Task breakdown, sprint coordination, progress tracking, requirements and documentation |
+
+## How I work
+
+**Understand the problem → Plan the work → Build and test → Learn and improve**
+
+I enjoy combining technical implementation with organized delivery: breaking down requirements, tracking progress, testing workflows, and refining the experience for users.
 
 ---
 
@@ -42,6 +67,6 @@ I'm Muhammad Abdullah, a software developer focused on building useful applicati
 
 **Build with purpose. Ship with care. Keep improving.**
 
-[Explore my repositories](https://github.com/abdullahhjg?tab=repositories)
+[View all repositories](https://github.com/abdullahhjg?tab=repositories)
 
 </div>
