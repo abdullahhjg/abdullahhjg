@@ -44,6 +44,10 @@ A desktop application demonstrating customer management, transactions, loan work
 
 `Java` `Swing` `OOP`
 
+## Project management experience
+
+**Project Manager Intern · Altegon** — Coordinating team task planning, Jira backlogs, sprint progress, and communication across project groups.
+
 ## Skills & tools
 
 | Area | Experience and tools |
@@ -59,11 +63,11 @@ A desktop application demonstrating customer management, transactions, loan work
 
 | Course or event | Issuer | Date | Credential |
 |:--|:--|:--|:--|
-| Create a custom workflow in Wrike | Coursera | Dec 2026 | [Certificate](certificates/wrike-custom-workflow.pdf) · [Verify](https://coursera.org/verify/G0BPQDFAKLVQ) |
-| Project Scheduling: Estimate Activity Durations | Coursera | Oct & Dec 2026 | [October certificate](certificates/project-scheduling-october-2026.pdf) · [Verify](https://coursera.org/verify/K4M6P55I3SB4) · [December certificate](certificates/project-scheduling-december-2026.pdf) · [Verify](https://coursera.org/verify/GT78ZWPBZCGW) |
-| Generative AI Software Development | Simplilearn SkillUp | Dec 2026 | [Certificate](certificates/generative-ai-software-development.pdf) |
-| Operating System Forensics | LinkedIn Learning | Jan 2026 | [Certificate](certificates/operating-system-forensics.pdf) |
-| Industry Tech Talk Session — participation | Shifa Software Engineering Society | Jan 2026 | [Certificate](certificates/industry-tech-talk-participation.pdf) |
+| Create a custom workflow in Wrike | Coursera | Dec 2026 | [Certificate](https://github.com/abdullahhjg/abdullahhjg/blob/main/certificates/wrike-custom-workflow.pdf) · [Verify](https://coursera.org/verify/G0BPQDFAKLVQ) |
+| Project Scheduling: Estimate Activity Durations | Coursera | Oct & Dec 2026 | [October certificate](https://github.com/abdullahhjg/abdullahhjg/blob/main/certificates/project-scheduling-october-2026.pdf) · [Verify](https://coursera.org/verify/K4M6P55I3SB4) · [December certificate](https://github.com/abdullahhjg/abdullahhjg/blob/main/certificates/project-scheduling-december-2026.pdf) · [Verify](https://coursera.org/verify/GT78ZWPBZCGW) |
+| Generative AI Software Development | Simplilearn SkillUp | Dec 2026 | [Certificate](https://github.com/abdullahhjg/abdullahhjg/blob/main/certificates/generative-ai-software-development.pdf) |
+| Operating System Forensics | LinkedIn Learning | Jan 2026 | [Certificate](https://github.com/abdullahhjg/abdullahhjg/blob/main/certificates/operating-system-forensics.pdf) |
+| Industry Tech Talk Session — participation | Shifa Software Engineering Society | Jan 2026 | [Certificate](https://github.com/abdullahhjg/abdullahhjg/blob/main/certificates/industry-tech-talk-participation.pdf) |
 
 ## How I work
 
