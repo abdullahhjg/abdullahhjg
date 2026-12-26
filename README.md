@@ -55,6 +55,16 @@ A desktop application demonstrating customer management, transactions, loan work
 | **Collaboration** | Git, GitHub, Jira, Wrike |
 | **Project practices** | Task breakdown, sprint coordination, progress tracking, requirements and documentation |
 
+## Certificates & learning
+
+| Course or event | Issuer | Date | Credential |
+|:--|:--|:--|:--|
+| Create a custom workflow in Wrike | Coursera | Dec 2026 | [Certificate](certificates/wrike-custom-workflow.pdf) · [Verify](https://coursera.org/verify/G0BPQDFAKLVQ) |
+| Project Scheduling: Estimate Activity Durations | Coursera | Oct & Dec 2026 | [October certificate](certificates/project-scheduling-october-2026.pdf) · [Verify](https://coursera.org/verify/K4M6P55I3SB4) · [December certificate](certificates/project-scheduling-december-2026.pdf) · [Verify](https://coursera.org/verify/GT78ZWPBZCGW) |
+| Generative AI Software Development | Simplilearn SkillUp | Dec 2026 | [Certificate](certificates/generative-ai-software-development.pdf) |
+| Operating System Forensics | LinkedIn Learning | Jan 2026 | [Certificate](certificates/operating-system-forensics.pdf) |
+| Industry Tech Talk Session — participation | Shifa Software Engineering Society | Jan 2026 | [Certificate](certificates/industry-tech-talk-participation.pdf) |
+
 ## How I work
 
 **Understand the problem → Plan the work → Build and test → Learn and improve**
